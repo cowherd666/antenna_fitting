@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30204.135
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "通讯库_TCP", "通讯库_TCP.csproj", "{15612B42-4928-42E9-95D1-8417980F4F29}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{15612B42-4928-42E9-95D1-8417980F4F29}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{15612B42-4928-42E9-95D1-8417980F4F29}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{15612B42-4928-42E9-95D1-8417980F4F29}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{15612B42-4928-42E9-95D1-8417980F4F29}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B7656071-D2D1-47AA-8207-C9B1931B76C7}
+	EndGlobalSection
+EndGlobal
