@@ -1,0 +1,673 @@
+08:35:09:809   系统加载中……
+08:35:12:079   验证License通过
+08:35:36:341   初始化硬件：运动控制卡成功！
+08:35:36:342   硬件：运动控制卡继承了接口Motion！
+08:35:36:342   硬件：运动控制卡继承了接口Input！
+08:35:36:342   硬件：运动控制卡继承了接口Output！
+08:35:37:412   初始化硬件：上相机成功！
+08:35:37:412   硬件：上相机继承了接口Input！
+08:35:37:412   硬件：上相机继承了接口Output！
+08:35:37:412   硬件：上相机继承了接口iCamera！
+08:35:37:984   初始化硬件：下相机成功！
+08:35:37:984   硬件：下相机继承了接口Input！
+08:35:37:984   硬件：下相机继承了接口Output！
+08:35:37:984   硬件：下相机继承了接口iCamera！
+08:35:37:999   通讯：上位机初始化成功！
+09:13:56:546   调用SetSpd返回值异常：4
+09:13:56:681   调用SetSpd返回值异常：4
+09:13:56:729   轴号：2，调用AbsMoveSigle返回值异常：1002
+09:46:38:890   系统加载中……
+09:46:40:889   验证License通过
+09:46:41:348   初始化硬件：运动控制卡成功！
+09:46:41:348   硬件：运动控制卡继承了接口Motion！
+09:46:41:348   硬件：运动控制卡继承了接口Input！
+09:46:41:348   硬件：运动控制卡继承了接口Output！
+09:46:42:208   初始化硬件：上相机成功！
+09:46:42:208   硬件：上相机继承了接口Input！
+09:46:42:208   硬件：上相机继承了接口Output！
+09:46:42:208   硬件：上相机继承了接口iCamera！
+09:46:42:949   初始化硬件：下相机成功！
+09:46:42:949   硬件：下相机继承了接口Input！
+09:46:42:949   硬件：下相机继承了接口Output！
+09:46:42:949   硬件：下相机继承了接口iCamera！
+09:46:42:963   通讯：上位机初始化成功！
+09:46:59:395   视觉任务：上相机吸嘴2定位视觉任务，工具名称：采集图片1,采图模式更改为：模板图片
+09:46:59:743   视觉任务：上相机吸嘴2定位视觉任务，工具名称：采集图片1,采图模式更改为：模板图片
+09:47:11:705   视觉任务：上相机吸嘴1定位视觉任务，工具名称：采集图片1,采图模式更改为：模板图片
+09:47:20:880   视觉任务：下相机吸嘴2定位视觉任务，工具名称：采集图片1,采图模式更改为：模板图片
+09:47:21:140   视觉任务：下相机吸嘴2定位视觉任务，工具名称：采集图片1,采图模式更改为：模板图片
+09:47:31:086   视觉任务：下相机吸嘴1定位视觉任务，工具名称：采集图片1,采图模式更改为：模板图片
+09:47:46:645   Definition.dll编译失败
+09:55:25:480   系统加载中……
+09:55:27:511   验证License通过
+09:55:27:969   初始化硬件：运动控制卡成功！
+09:55:27:969   硬件：运动控制卡继承了接口Motion！
+09:55:27:969   硬件：运动控制卡继承了接口Input！
+09:55:27:969   硬件：运动控制卡继承了接口Output！
+09:55:28:841   初始化硬件：上相机成功！
+09:55:28:841   硬件：上相机继承了接口Input！
+09:55:28:841   硬件：上相机继承了接口Output！
+09:55:28:842   硬件：上相机继承了接口iCamera！
+09:55:29:571   初始化硬件：下相机成功！
+09:55:29:571   硬件：下相机继承了接口Input！
+09:55:29:571   硬件：下相机继承了接口Output！
+09:55:29:571   硬件：下相机继承了接口iCamera！
+09:55:29:585   通讯：上位机初始化成功！
+09:56:13:146   系统加载中……
+09:56:15:123   验证License通过
+09:56:15:581   初始化硬件：运动控制卡成功！
+09:56:15:581   硬件：运动控制卡继承了接口Motion！
+09:56:15:581   硬件：运动控制卡继承了接口Input！
+09:56:15:581   硬件：运动控制卡继承了接口Output！
+09:56:16:361   初始化硬件：上相机成功！
+09:56:16:362   硬件：上相机继承了接口Input！
+09:56:16:362   硬件：上相机继承了接口Output！
+09:56:16:362   硬件：上相机继承了接口iCamera！
+09:56:17:033   初始化硬件：下相机成功！
+09:56:17:033   硬件：下相机继承了接口Input！
+09:56:17:033   硬件：下相机继承了接口Output！
+09:56:17:033   硬件：下相机继承了接口iCamera！
+09:56:17:049   通讯：上位机初始化成功！
+09:56:44:041   硬件：下相机掉线重连！
+09:57:49:367   系统加载中……
+09:57:51:330   验证License通过
+09:57:51:790   初始化硬件：运动控制卡成功！
+09:57:51:791   硬件：运动控制卡继承了接口Motion！
+09:57:51:791   硬件：运动控制卡继承了接口Input！
+09:57:51:791   硬件：运动控制卡继承了接口Output！
+09:57:52:593   初始化硬件：上相机成功！
+09:57:52:593   硬件：上相机继承了接口Input！
+09:57:52:593   硬件：上相机继承了接口Output！
+09:57:52:593   硬件：上相机继承了接口iCamera！
+09:57:53:330   初始化硬件：下相机成功！
+09:57:53:330   硬件：下相机继承了接口Input！
+09:57:53:330   硬件：下相机继承了接口Output！
+09:57:53:330   硬件：下相机继承了接口iCamera！
+09:57:53:344   通讯：上位机初始化成功！
+09:58:21:553   视觉任务：上相机吸嘴2定位视觉任务，工具名称：采集图片1,采图模式更改为：相机
+09:58:23:345   视觉任务：上相机吸嘴2定位视觉任务，工具名称：采集图片1,采图模式更改为：模板图片
+09:59:02:601   Definition.dll编译失败
+10:19:24:840   系统加载中……
+10:19:26:841   验证License通过
+10:19:27:264   初始化硬件：运动控制卡成功！
+10:19:27:264   硬件：运动控制卡继承了接口Motion！
+10:19:27:264   硬件：运动控制卡继承了接口Input！
+10:19:27:264   硬件：运动控制卡继承了接口Output！
+10:19:28:114   初始化硬件：上相机成功！
+10:19:28:114   硬件：上相机继承了接口Input！
+10:19:28:114   硬件：上相机继承了接口Output！
+10:19:28:114   硬件：上相机继承了接口iCamera！
+10:19:28:532   初始化硬件：下相机成功！
+10:19:28:532   硬件：下相机继承了接口Input！
+10:19:28:532   硬件：下相机继承了接口Output！
+10:19:28:532   硬件：下相机继承了接口iCamera！
+10:19:28:575   通讯：上位机初始化成功！
+10:20:07:462   系统加载中……
+10:20:09:351   验证License通过
+10:20:09:801   初始化硬件：运动控制卡成功！
+10:20:09:801   硬件：运动控制卡继承了接口Motion！
+10:20:09:801   硬件：运动控制卡继承了接口Input！
+10:20:09:801   硬件：运动控制卡继承了接口Output！
+10:20:10:678   初始化硬件：上相机成功！
+10:20:10:678   硬件：上相机继承了接口Input！
+10:20:10:678   硬件：上相机继承了接口Output！
+10:20:10:678   硬件：上相机继承了接口iCamera！
+10:20:11:098   初始化硬件：下相机成功！
+10:20:11:098   硬件：下相机继承了接口Input！
+10:20:11:098   硬件：下相机继承了接口Output！
+10:20:11:098   硬件：下相机继承了接口iCamera！
+10:20:11:137   通讯：上位机初始化成功！
+10:20:55:623   系统加载中……
+10:20:57:534   验证License通过
+10:20:57:999   初始化硬件：运动控制卡成功！
+10:20:57:999   硬件：运动控制卡继承了接口Motion！
+10:20:57:999   硬件：运动控制卡继承了接口Input！
+10:20:57:999   硬件：运动控制卡继承了接口Output！
+10:20:58:862   初始化硬件：上相机成功！
+10:20:58:862   硬件：上相机继承了接口Input！
+10:20:58:862   硬件：上相机继承了接口Output！
+10:20:58:862   硬件：上相机继承了接口iCamera！
+10:20:59:282   初始化硬件：下相机成功！
+10:20:59:282   硬件：下相机继承了接口Input！
+10:20:59:282   硬件：下相机继承了接口Output！
+10:20:59:282   硬件：下相机继承了接口iCamera！
+10:20:59:327   通讯：上位机初始化成功！
+10:21:29:053   系统加载中……
+10:21:31:066   验证License通过
+10:21:31:523   初始化硬件：运动控制卡成功！
+10:21:31:523   硬件：运动控制卡继承了接口Motion！
+10:21:31:523   硬件：运动控制卡继承了接口Input！
+10:21:31:523   硬件：运动控制卡继承了接口Output！
+10:21:32:387   初始化硬件：上相机成功！
+10:21:32:387   硬件：上相机继承了接口Input！
+10:21:32:387   硬件：上相机继承了接口Output！
+10:21:32:387   硬件：上相机继承了接口iCamera！
+10:21:32:808   初始化硬件：下相机成功！
+10:21:32:808   硬件：下相机继承了接口Input！
+10:21:32:808   硬件：下相机继承了接口Output！
+10:21:32:808   硬件：下相机继承了接口iCamera！
+10:21:32:843   通讯：上位机初始化成功！
+10:21:47:826   Definition.dll编译失败
+10:39:21:406   Definition.dll编译失败
+10:39:28:895   Definition.dll编译失败
+10:40:42:725   Definition.dll编译失败
+10:40:59:856   Definition.dll编译失败
+10:41:13:769   系统加载中……
+10:41:15:743   验证License通过
+10:41:16:209   初始化硬件：运动控制卡成功！
+10:41:16:209   硬件：运动控制卡继承了接口Motion！
+10:41:16:210   硬件：运动控制卡继承了接口Input！
+10:41:16:210   硬件：运动控制卡继承了接口Output！
+10:41:17:052   初始化硬件：上相机成功！
+10:41:17:052   硬件：上相机继承了接口Input！
+10:41:17:052   硬件：上相机继承了接口Output！
+10:41:17:053   硬件：上相机继承了接口iCamera！
+10:41:17:785   初始化硬件：下相机成功！
+10:41:17:785   硬件：下相机继承了接口Input！
+10:41:17:785   硬件：下相机继承了接口Output！
+10:41:17:785   硬件：下相机继承了接口iCamera！
+10:41:17:799   通讯：上位机初始化成功！
+10:42:24:416   系统加载中……
+10:42:26:391   验证License通过
+10:42:26:860   初始化硬件：运动控制卡成功！
+10:42:26:860   硬件：运动控制卡继承了接口Motion！
+10:42:26:860   硬件：运动控制卡继承了接口Input！
+10:42:26:860   硬件：运动控制卡继承了接口Output！
+10:42:27:698   初始化硬件：上相机成功！
+10:42:27:698   硬件：上相机继承了接口Input！
+10:42:27:698   硬件：上相机继承了接口Output！
+10:42:27:698   硬件：上相机继承了接口iCamera！
+10:42:28:428   初始化硬件：下相机成功！
+10:42:28:428   硬件：下相机继承了接口Input！
+10:42:28:428   硬件：下相机继承了接口Output！
+10:42:28:428   硬件：下相机继承了接口iCamera！
+10:42:28:441   通讯：上位机初始化成功！
+10:42:38:688   Definition.dll编译失败
+10:42:46:627   Definition.dll编译失败
+10:42:53:054   Definition.dll编译失败
+10:49:54:201   Definition.dll编译失败
+10:50:48:714   Definition.dll编译失败
+10:50:52:545   硬件：下相机掉线重连！
+10:51:26:398   系统加载中……
+10:51:28:474   验证License通过
+10:51:28:900   初始化硬件：运动控制卡成功！
+10:51:28:900   硬件：运动控制卡继承了接口Motion！
+10:51:28:900   硬件：运动控制卡继承了接口Input！
+10:51:28:900   硬件：运动控制卡继承了接口Output！
+10:51:29:736   初始化硬件：上相机成功！
+10:51:29:736   硬件：上相机继承了接口Input！
+10:51:29:736   硬件：上相机继承了接口Output！
+10:51:29:736   硬件：上相机继承了接口iCamera！
+10:51:30:156   初始化硬件：下相机成功！
+10:51:30:156   硬件：下相机继承了接口Input！
+10:51:30:156   硬件：下相机继承了接口Output！
+10:51:30:156   硬件：下相机继承了接口iCamera！
+10:51:30:199   通讯：上位机初始化成功！
+10:51:46:919   Definition.dll编译失败
+10:56:08:748   系统加载中……
+10:56:10:828   验证License通过
+10:56:11:299   初始化硬件：运动控制卡成功！
+10:56:11:299   硬件：运动控制卡继承了接口Motion！
+10:56:11:299   硬件：运动控制卡继承了接口Input！
+10:56:11:299   硬件：运动控制卡继承了接口Output！
+10:56:12:154   初始化硬件：上相机成功！
+10:56:12:154   硬件：上相机继承了接口Input！
+10:56:12:154   硬件：上相机继承了接口Output！
+10:56:12:154   硬件：上相机继承了接口iCamera！
+10:56:12:889   初始化硬件：下相机成功！
+10:56:12:889   硬件：下相机继承了接口Input！
+10:56:12:889   硬件：下相机继承了接口Output！
+10:56:12:889   硬件：下相机继承了接口iCamera！
+10:56:12:903   通讯：上位机初始化成功！
+10:56:27:158   硬件：上相机掉线重连！
+10:59:30:599   系统加载中……
+10:59:32:597   验证License通过
+10:59:33:042   初始化硬件：运动控制卡成功！
+10:59:33:042   硬件：运动控制卡继承了接口Motion！
+10:59:33:042   硬件：运动控制卡继承了接口Input！
+10:59:33:042   硬件：运动控制卡继承了接口Output！
+10:59:33:909   初始化硬件：上相机成功！
+10:59:33:910   硬件：上相机继承了接口Input！
+10:59:33:910   硬件：上相机继承了接口Output！
+10:59:33:910   硬件：上相机继承了接口iCamera！
+10:59:34:644   初始化硬件：下相机成功！
+10:59:34:644   硬件：下相机继承了接口Input！
+10:59:34:644   硬件：下相机继承了接口Output！
+10:59:34:644   硬件：下相机继承了接口iCamera！
+10:59:34:658   通讯：上位机初始化成功！
+11:02:43:066   系统加载中……
+11:02:45:007   验证License通过
+11:02:45:488   初始化硬件：运动控制卡成功！
+11:02:45:488   硬件：运动控制卡继承了接口Motion！
+11:02:45:488   硬件：运动控制卡继承了接口Input！
+11:02:45:488   硬件：运动控制卡继承了接口Output！
+11:02:46:346   初始化硬件：上相机成功！
+11:02:46:346   硬件：上相机继承了接口Input！
+11:02:46:346   硬件：上相机继承了接口Output！
+11:02:46:346   硬件：上相机继承了接口iCamera！
+11:02:47:066   初始化硬件：下相机成功！
+11:02:47:066   硬件：下相机继承了接口Input！
+11:02:47:066   硬件：下相机继承了接口Output！
+11:02:47:066   硬件：下相机继承了接口iCamera！
+11:02:47:080   通讯：上位机初始化成功！
+11:03:29:660   Definition.dll编译失败
+11:08:00:786   Definition.dll编译失败
+11:08:24:913   Definition.dll编译失败
+11:08:48:779   视觉任务：上相机吸嘴2定位视觉任务，工具名称：采集图片1,采图模式更改为：模板图片
+11:08:55:470   视觉任务：上相机吸嘴2定位视觉任务，工具名称：采集图片1,采图模式更改为：相机
+13:44:34:907   硬件：下相机掉线重连！
+13:44:45:242   系统加载中……
+13:44:47:178   验证License通过
+13:45:11:320   初始化硬件：运动控制卡成功！
+13:45:11:321   硬件：运动控制卡继承了接口Motion！
+13:45:11:321   硬件：运动控制卡继承了接口Input！
+13:45:11:321   硬件：运动控制卡继承了接口Output！
+13:45:12:100   初始化硬件：上相机成功！
+13:45:12:100   硬件：上相机继承了接口Input！
+13:45:12:100   硬件：上相机继承了接口Output！
+13:45:12:100   硬件：上相机继承了接口iCamera！
+13:45:12:769   初始化硬件：下相机成功！
+13:45:12:769   硬件：下相机继承了接口Input！
+13:45:12:769   硬件：下相机继承了接口Output！
+13:45:12:769   硬件：下相机继承了接口iCamera！
+13:45:12:783   通讯：上位机初始化成功！
+13:46:38:331   系统加载中……
+13:46:40:279   验证License通过
+13:46:40:729   初始化硬件：运动控制卡成功！
+13:46:40:729   硬件：运动控制卡继承了接口Motion！
+13:46:40:729   硬件：运动控制卡继承了接口Input！
+13:46:40:729   硬件：运动控制卡继承了接口Output！
+13:46:41:557   初始化硬件：上相机成功！
+13:46:41:557   硬件：上相机继承了接口Input！
+13:46:41:557   硬件：上相机继承了接口Output！
+13:46:41:557   硬件：上相机继承了接口iCamera！
+13:46:42:261   初始化硬件：下相机成功！
+13:46:42:261   硬件：下相机继承了接口Input！
+13:46:42:261   硬件：下相机继承了接口Output！
+13:46:42:261   硬件：下相机继承了接口iCamera！
+13:46:42:275   通讯：上位机初始化成功！
+13:47:43:698   系统加载中……
+13:47:45:716   验证License通过
+13:47:46:179   初始化硬件：运动控制卡成功！
+13:47:46:180   硬件：运动控制卡继承了接口Motion！
+13:47:46:180   硬件：运动控制卡继承了接口Input！
+13:47:46:180   硬件：运动控制卡继承了接口Output！
+13:47:47:064   初始化硬件：上相机成功！
+13:47:47:064   硬件：上相机继承了接口Input！
+13:47:47:064   硬件：上相机继承了接口Output！
+13:47:47:065   硬件：上相机继承了接口iCamera！
+13:47:47:821   初始化硬件：下相机成功！
+13:47:47:821   硬件：下相机继承了接口Input！
+13:47:47:821   硬件：下相机继承了接口Output！
+13:47:47:821   硬件：下相机继承了接口iCamera！
+13:47:47:835   通讯：上位机初始化成功！
+13:48:20:231   系统加载中……
+13:48:22:214   验证License通过
+13:48:22:686   初始化硬件：运动控制卡成功！
+13:48:22:686   硬件：运动控制卡继承了接口Motion！
+13:48:22:686   硬件：运动控制卡继承了接口Input！
+13:48:22:686   硬件：运动控制卡继承了接口Output！
+13:48:23:497   初始化硬件：上相机成功！
+13:48:23:497   硬件：上相机继承了接口Input！
+13:48:23:497   硬件：上相机继承了接口Output！
+13:48:23:497   硬件：上相机继承了接口iCamera！
+13:48:24:233   初始化硬件：下相机成功！
+13:48:24:233   硬件：下相机继承了接口Input！
+13:48:24:233   硬件：下相机继承了接口Output！
+13:48:24:233   硬件：下相机继承了接口iCamera！
+13:48:24:255   通讯：上位机初始化成功！
+13:49:15:171   Definition.dll编译失败
+14:39:51:925   系统加载中……
+14:39:53:964   验证License通过
+14:40:18:287   初始化硬件：运动控制卡成功！
+14:40:18:287   硬件：运动控制卡继承了接口Motion！
+14:40:18:287   硬件：运动控制卡继承了接口Input！
+14:40:18:287   硬件：运动控制卡继承了接口Output！
+14:40:19:172   初始化硬件：上相机成功！
+14:40:19:172   硬件：上相机继承了接口Input！
+14:40:19:172   硬件：上相机继承了接口Output！
+14:40:19:172   硬件：上相机继承了接口iCamera！
+14:40:19:593   初始化硬件：下相机成功！
+14:40:19:593   硬件：下相机继承了接口Input！
+14:40:19:593   硬件：下相机继承了接口Output！
+14:40:19:593   硬件：下相机继承了接口iCamera！
+14:40:19:626   通讯：上位机初始化成功！
+14:57:41:280   调用Home返回值异常：1312
+14:58:07:345   系统加载中……
+14:58:09:386   验证License通过
+14:58:09:849   初始化硬件：运动控制卡成功！
+14:58:09:849   硬件：运动控制卡继承了接口Motion！
+14:58:09:849   硬件：运动控制卡继承了接口Input！
+14:58:09:849   硬件：运动控制卡继承了接口Output！
+14:58:10:723   初始化硬件：上相机成功！
+14:58:10:723   硬件：上相机继承了接口Input！
+14:58:10:723   硬件：上相机继承了接口Output！
+14:58:10:723   硬件：上相机继承了接口iCamera！
+14:58:11:144   初始化硬件：下相机成功！
+14:58:11:144   硬件：下相机继承了接口Input！
+14:58:11:144   硬件：下相机继承了接口Output！
+14:58:11:144   硬件：下相机继承了接口iCamera！
+14:58:11:182   通讯：上位机初始化成功！
+14:58:45:002   系统加载中……
+14:58:46:922   验证License通过
+14:58:47:372   初始化硬件：运动控制卡成功！
+14:58:47:372   硬件：运动控制卡继承了接口Motion！
+14:58:47:372   硬件：运动控制卡继承了接口Input！
+14:58:47:372   硬件：运动控制卡继承了接口Output！
+14:58:48:188   初始化硬件：上相机成功！
+14:58:48:188   硬件：上相机继承了接口Input！
+14:58:48:188   硬件：上相机继承了接口Output！
+14:58:48:189   硬件：上相机继承了接口iCamera！
+14:58:48:611   初始化硬件：下相机成功！
+14:58:48:611   硬件：下相机继承了接口Input！
+14:58:48:611   硬件：下相机继承了接口Output！
+14:58:48:611   硬件：下相机继承了接口iCamera！
+14:58:48:651   通讯：上位机初始化成功！
+14:59:20:607   硬件：下相机掉线重连！
+14:59:27:396   系统加载中……
+14:59:29:310   验证License通过
+14:59:29:753   初始化硬件：运动控制卡成功！
+14:59:29:753   硬件：运动控制卡继承了接口Motion！
+14:59:29:753   硬件：运动控制卡继承了接口Input！
+14:59:29:753   硬件：运动控制卡继承了接口Output！
+14:59:30:611   初始化硬件：上相机成功！
+14:59:30:611   硬件：上相机继承了接口Input！
+14:59:30:611   硬件：上相机继承了接口Output！
+14:59:30:611   硬件：上相机继承了接口iCamera！
+14:59:31:304   初始化硬件：下相机成功！
+14:59:31:304   硬件：下相机继承了接口Input！
+14:59:31:304   硬件：下相机继承了接口Output！
+14:59:31:304   硬件：下相机继承了接口iCamera！
+14:59:31:318   通讯：上位机初始化成功！
+15:00:31:319   硬件：下相机掉线重连！
+15:00:37:351   系统加载中……
+15:00:39:276   验证License通过
+15:00:39:731   初始化硬件：运动控制卡成功！
+15:00:39:731   硬件：运动控制卡继承了接口Motion！
+15:00:39:731   硬件：运动控制卡继承了接口Input！
+15:00:39:731   硬件：运动控制卡继承了接口Output！
+15:00:40:547   初始化硬件：上相机成功！
+15:00:40:547   硬件：上相机继承了接口Input！
+15:00:40:547   硬件：上相机继承了接口Output！
+15:00:40:548   硬件：上相机继承了接口iCamera！
+15:00:41:272   初始化硬件：下相机成功！
+15:00:41:272   硬件：下相机继承了接口Input！
+15:00:41:272   硬件：下相机继承了接口Output！
+15:00:41:272   硬件：下相机继承了接口iCamera！
+15:00:41:286   通讯：上位机初始化成功！
+15:11:10:000   系统加载中……
+15:11:12:131   验证License通过
+15:11:12:538   初始化硬件：运动控制卡成功！
+15:11:12:538   硬件：运动控制卡继承了接口Motion！
+15:11:12:538   硬件：运动控制卡继承了接口Input！
+15:11:12:538   硬件：运动控制卡继承了接口Output！
+15:11:13:354   初始化硬件：上相机成功！
+15:11:13:354   硬件：上相机继承了接口Input！
+15:11:13:354   硬件：上相机继承了接口Output！
+15:11:13:355   硬件：上相机继承了接口iCamera！
+15:11:14:123   初始化硬件：下相机成功！
+15:11:14:123   硬件：下相机继承了接口Input！
+15:11:14:123   硬件：下相机继承了接口Output！
+15:11:14:123   硬件：下相机继承了接口iCamera！
+15:11:14:138   通讯：上位机初始化成功！
+15:11:39:050   Definition.dll编译失败
+15:11:43:844   Definition.dll编译失败
+15:11:50:226   Definition.dll编译失败
+15:20:08:059   系统加载中……
+15:20:09:922   验证License通过
+15:20:10:353   初始化硬件：运动控制卡成功！
+15:20:10:353   硬件：运动控制卡继承了接口Motion！
+15:20:10:353   硬件：运动控制卡继承了接口Input！
+15:20:10:353   硬件：运动控制卡继承了接口Output！
+15:20:11:180   初始化硬件：上相机成功！
+15:20:11:180   硬件：上相机继承了接口Input！
+15:20:11:180   硬件：上相机继承了接口Output！
+15:20:11:180   硬件：上相机继承了接口iCamera！
+15:20:11:866   初始化硬件：下相机成功！
+15:20:11:866   硬件：下相机继承了接口Input！
+15:20:11:866   硬件：下相机继承了接口Output！
+15:20:11:866   硬件：下相机继承了接口iCamera！
+15:20:11:879   通讯：上位机初始化成功！
+15:32:11:204   轴号：1，调用AbsMoveSigle返回值异常：1012
+15:35:36:633   Definition.dll编译失败
+15:38:57:633   Definition.dll编译失败
+15:48:25:175   Definition.dll编译失败
+15:49:15:988   Definition.dll编译失败
+15:49:17:881   Definition.dll编译失败
+15:51:34:642   Definition.dll编译失败
+15:52:40:724   视觉任务：下相机吸嘴2定位视觉任务，工具名称：采集图片1,采图模式更改为：相机
+15:52:59:330   视觉任务：下相机吸嘴2定位视觉任务，工具名称：采集图片1,采图模式更改为：模板图片
+15:52:59:330   视觉任务：下相机吸嘴2定位视觉任务，工具名称：采集图片1,点击了注册图像按钮
+15:54:39:765   视觉任务：下相机吸嘴2定位视觉任务，工具名称：采集图片1,采图模式更改为：相机
+15:54:50:727   Definition.dll编译失败
+15:54:52:446   Definition.dll编译失败
+15:56:57:098   视觉任务：上相机吸嘴2定位视觉任务，工具名称：采集图片1,采图模式更改为：相机
+15:57:28:737   视觉任务：上相机吸嘴2定位视觉任务，工具名称：采集图片1,采图模式更改为：模板图片
+15:57:28:737   视觉任务：上相机吸嘴2定位视觉任务，工具名称：采集图片1,点击了注册图像按钮
+15:58:53:585   视觉任务：上相机吸嘴2定位视觉任务，工具名称：采集图片1,采图模式更改为：相机
+15:59:07:394   Definition.dll编译失败
+15:59:09:199   Definition.dll编译失败
+16:03:54:434   视觉任务：下相机吸嘴1定位视觉任务，工具名称：采集图片1,采图模式更改为：模板图片
+16:03:54:793   视觉任务：下相机吸嘴1定位视觉任务，工具名称：采集图片1,采图模式更改为：相机
+16:04:10:662   视觉任务：下相机吸嘴1定位视觉任务，工具名称：采集图片1,采图模式更改为：模板图片
+16:04:10:663   视觉任务：下相机吸嘴1定位视觉任务，工具名称：采集图片1,点击了注册图像按钮
+16:06:07:242   视觉任务：下相机吸嘴1定位视觉任务，工具名称：采集图片1,采图模式更改为：相机
+16:06:16:247   Definition.dll编译失败
+16:08:38:527   视觉任务：上相机吸嘴1定位视觉任务，工具名称：采集图片1,采图模式更改为：模板图片
+16:08:38:734   视觉任务：上相机吸嘴1定位视觉任务，工具名称：采集图片1,采图模式更改为：相机
+16:08:51:084   视觉任务：上相机吸嘴1定位视觉任务，工具名称：采集图片1,采图模式更改为：模板图片
+16:08:51:084   视觉任务：上相机吸嘴1定位视觉任务，工具名称：采集图片1,点击了注册图像按钮
+16:10:43:030   视觉任务：上相机吸嘴1定位视觉任务，工具名称：采集图片1,采图模式更改为：相机
+16:11:00:316   Definition.dll编译失败
+16:11:02:062   Definition.dll编译失败
+16:26:43:753   系统加载中……
+16:26:45:713   验证License通过
+16:26:46:181   初始化硬件：运动控制卡成功！
+16:26:46:181   硬件：运动控制卡继承了接口Motion！
+16:26:46:181   硬件：运动控制卡继承了接口Input！
+16:26:46:181   硬件：运动控制卡继承了接口Output！
+16:26:46:644   初始化硬件：上相机成功！
+16:26:46:644   硬件：上相机继承了接口Input！
+16:26:46:644   硬件：上相机继承了接口Output！
+16:26:46:645   硬件：上相机继承了接口iCamera！
+16:26:47:070   初始化硬件：下相机成功！
+16:26:47:070   硬件：下相机继承了接口Input！
+16:26:47:070   硬件：下相机继承了接口Output！
+16:26:47:070   硬件：下相机继承了接口iCamera！
+16:26:47:115   通讯：上位机初始化成功！
+16:34:22:869   [2026-06-24 16:34:22:860] 异常闪退记录:System.Collections.Generic.KeyNotFoundException: 给定关键字不在字典中。
+   在 System.ThrowHelper.ThrowKeyNotFoundException()
+   在 System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   在 Motion.手动调试界面.timer1_Tick(Object sender, EventArgs e)
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+16:34:23:062   [2026-06-24 16:34:23:062] 异常闪退记录:System.Collections.Generic.KeyNotFoundException: 给定关键字不在字典中。
+   在 System.ThrowHelper.ThrowKeyNotFoundException()
+   在 System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   在 Motion.手动调试界面.timer1_Tick(Object sender, EventArgs e)
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+16:34:23:266   [2026-06-24 16:34:23:266] 异常闪退记录:System.Collections.Generic.KeyNotFoundException: 给定关键字不在字典中。
+   在 System.ThrowHelper.ThrowKeyNotFoundException()
+   在 System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   在 Motion.手动调试界面.timer1_Tick(Object sender, EventArgs e)
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+16:34:23:470   [2026-06-24 16:34:23:470] 异常闪退记录:System.Collections.Generic.KeyNotFoundException: 给定关键字不在字典中。
+   在 System.ThrowHelper.ThrowKeyNotFoundException()
+   在 System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   在 Motion.手动调试界面.timer1_Tick(Object sender, EventArgs e)
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+16:34:23:672   [2026-06-24 16:34:23:672] 异常闪退记录:System.Collections.Generic.KeyNotFoundException: 给定关键字不在字典中。
+   在 System.ThrowHelper.ThrowKeyNotFoundException()
+   在 System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   在 Motion.手动调试界面.timer1_Tick(Object sender, EventArgs e)
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+16:34:23:878   [2026-06-24 16:34:23:878] 异常闪退记录:System.Collections.Generic.KeyNotFoundException: 给定关键字不在字典中。
+   在 System.ThrowHelper.ThrowKeyNotFoundException()
+   在 System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   在 Motion.手动调试界面.timer1_Tick(Object sender, EventArgs e)
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+16:34:24:081   [2026-06-24 16:34:24:081] 异常闪退记录:System.Collections.Generic.KeyNotFoundException: 给定关键字不在字典中。
+   在 System.ThrowHelper.ThrowKeyNotFoundException()
+   在 System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   在 Motion.手动调试界面.timer1_Tick(Object sender, EventArgs e)
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+16:34:24:281   [2026-06-24 16:34:24:281] 异常闪退记录:System.Collections.Generic.KeyNotFoundException: 给定关键字不在字典中。
+   在 System.ThrowHelper.ThrowKeyNotFoundException()
+   在 System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   在 Motion.手动调试界面.timer1_Tick(Object sender, EventArgs e)
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+16:34:24:486   [2026-06-24 16:34:24:486] 异常闪退记录:System.Collections.Generic.KeyNotFoundException: 给定关键字不在字典中。
+   在 System.ThrowHelper.ThrowKeyNotFoundException()
+   在 System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   在 Motion.手动调试界面.timer1_Tick(Object sender, EventArgs e)
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+16:34:24:687   [2026-06-24 16:34:24:687] 异常闪退记录:System.Collections.Generic.KeyNotFoundException: 给定关键字不在字典中。
+   在 System.ThrowHelper.ThrowKeyNotFoundException()
+   在 System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   在 Motion.手动调试界面.timer1_Tick(Object sender, EventArgs e)
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+16:34:24:900   [2026-06-24 16:34:24:900] 异常闪退记录:System.Collections.Generic.KeyNotFoundException: 给定关键字不在字典中。
+   在 System.ThrowHelper.ThrowKeyNotFoundException()
+   在 System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   在 Motion.手动调试界面.timer1_Tick(Object sender, EventArgs e)
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+16:34:25:093   [2026-06-24 16:34:25:093] 异常闪退记录:System.Collections.Generic.KeyNotFoundException: 给定关键字不在字典中。
+   在 System.ThrowHelper.ThrowKeyNotFoundException()
+   在 System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   在 Motion.手动调试界面.timer1_Tick(Object sender, EventArgs e)
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+16:34:25:299   [2026-06-24 16:34:25:299] 异常闪退记录:System.Collections.Generic.KeyNotFoundException: 给定关键字不在字典中。
+   在 System.ThrowHelper.ThrowKeyNotFoundException()
+   在 System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   在 Motion.手动调试界面.timer1_Tick(Object sender, EventArgs e)
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+16:34:25:500   [2026-06-24 16:34:25:500] 异常闪退记录:System.Collections.Generic.KeyNotFoundException: 给定关键字不在字典中。
+   在 System.ThrowHelper.ThrowKeyNotFoundException()
+   在 System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   在 Motion.手动调试界面.timer1_Tick(Object sender, EventArgs e)
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+16:34:25:702   [2026-06-24 16:34:25:702] 异常闪退记录:System.Collections.Generic.KeyNotFoundException: 给定关键字不在字典中。
+   在 System.ThrowHelper.ThrowKeyNotFoundException()
+   在 System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   在 Motion.手动调试界面.timer1_Tick(Object sender, EventArgs e)
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+16:34:25:908   [2026-06-24 16:34:25:908] 异常闪退记录:System.Collections.Generic.KeyNotFoundException: 给定关键字不在字典中。
+   在 System.ThrowHelper.ThrowKeyNotFoundException()
+   在 System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   在 Motion.手动调试界面.timer1_Tick(Object sender, EventArgs e)
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+16:34:26:109   [2026-06-24 16:34:26:109] 异常闪退记录:System.Collections.Generic.KeyNotFoundException: 给定关键字不在字典中。
+   在 System.ThrowHelper.ThrowKeyNotFoundException()
+   在 System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   在 Motion.手动调试界面.timer1_Tick(Object sender, EventArgs e)
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+16:34:26:316   [2026-06-24 16:34:26:316] 异常闪退记录:System.Collections.Generic.KeyNotFoundException: 给定关键字不在字典中。
+   在 System.ThrowHelper.ThrowKeyNotFoundException()
+   在 System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   在 Motion.手动调试界面.timer1_Tick(Object sender, EventArgs e)
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+16:34:26:515   [2026-06-24 16:34:26:515] 异常闪退记录:System.Collections.Generic.KeyNotFoundException: 给定关键字不在字典中。
+   在 System.ThrowHelper.ThrowKeyNotFoundException()
+   在 System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   在 Motion.手动调试界面.timer1_Tick(Object sender, EventArgs e)
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+16:35:44:994   视觉任务：上相机标定，工具名称：采集图片1,采图模式更改为：模板图片
+16:37:57:828   视觉任务：上相机标定，工具名称：采集图片1,采图模式更改为：相机
+16:38:04:884   视觉任务：上相机标定，工具名称：采集图片1,采图模式更改为：模板图片
+16:38:15:101   视觉任务：上相机标定，工具名称：采集图片1,采图模式更改为：相机
+16:38:27:718   视觉任务：上相机标定，工具名称：采集图片1,采图模式更改为：模板图片
+16:38:30:952   视觉任务：上相机标定，工具名称：采集图片1,采图模式更改为：相机
+17:04:03:330   Definition.dll编译失败
+17:12:57:731   系统加载中……
+17:12:59:759   验证License通过
+17:13:00:211   初始化硬件：运动控制卡成功！
+17:13:00:211   硬件：运动控制卡继承了接口Motion！
+17:13:00:211   硬件：运动控制卡继承了接口Input！
+17:13:00:211   硬件：运动控制卡继承了接口Output！
+17:13:00:673   初始化硬件：上相机成功！
+17:13:00:673   硬件：上相机继承了接口Input！
+17:13:00:673   硬件：上相机继承了接口Output！
+17:13:00:673   硬件：上相机继承了接口iCamera！
+17:13:01:087   初始化硬件：下相机成功！
+17:13:01:087   硬件：下相机继承了接口Input！
+17:13:01:087   硬件：下相机继承了接口Output！
+17:13:01:087   硬件：下相机继承了接口iCamera！
+17:13:01:116   通讯：上位机初始化成功！
+17:13:36:267   Definition.dll编译失败
+17:13:45:862   系统加载中……
+17:13:47:815   验证License通过
+17:13:48:287   初始化硬件：运动控制卡成功！
+17:13:48:288   硬件：运动控制卡继承了接口Motion！
+17:13:48:288   硬件：运动控制卡继承了接口Input！
+17:13:48:288   硬件：运动控制卡继承了接口Output！
+17:13:49:135   初始化硬件：上相机成功！
+17:13:49:135   硬件：上相机继承了接口Input！
+17:13:49:135   硬件：上相机继承了接口Output！
+17:13:49:135   硬件：上相机继承了接口iCamera！
+17:13:49:859   初始化硬件：下相机成功！
+17:13:49:859   硬件：下相机继承了接口Input！
+17:13:49:859   硬件：下相机继承了接口Output！
+17:13:49:859   硬件：下相机继承了接口iCamera！
+17:13:49:873   通讯：上位机初始化成功！
+17:22:14:645   视觉任务：下相机吸嘴1定位视觉任务，工具名称：采集图片1,采图模式更改为：模板图片
+17:22:14:646   视觉任务：下相机吸嘴1定位视觉任务，工具名称：采集图片1,点击了注册图像按钮
+17:23:43:652   视觉任务：下相机吸嘴1定位视觉任务，工具名称：采集图片1,采图模式更改为：相机
+17:23:52:519   Definition.dll编译失败
+17:25:13:346   视觉任务：上相机吸嘴1定位视觉任务，工具名称：采集图片1,采图模式更改为：模板图片
+17:25:13:346   视觉任务：上相机吸嘴1定位视觉任务，工具名称：采集图片1,点击了注册图像按钮
+17:26:15:139   视觉任务：上相机吸嘴1定位视觉任务，工具名称：采集图片1,采图模式更改为：相机
+17:26:34:906   Definition.dll编译失败
+17:26:36:810   Definition.dll编译失败
+17:33:57:474   Definition.dll编译失败
+17:34:38:132   系统加载中……
+17:34:40:098   验证License通过
+17:34:40:532   初始化硬件：运动控制卡成功！
+17:34:40:532   硬件：运动控制卡继承了接口Motion！
+17:34:40:532   硬件：运动控制卡继承了接口Input！
+17:34:40:532   硬件：运动控制卡继承了接口Output！
+17:34:41:371   初始化硬件：上相机成功！
+17:34:41:371   硬件：上相机继承了接口Input！
+17:34:41:371   硬件：上相机继承了接口Output！
+17:34:41:371   硬件：上相机继承了接口iCamera！
+17:34:41:792   初始化硬件：下相机成功！
+17:34:41:792   硬件：下相机继承了接口Input！
+17:34:41:792   硬件：下相机继承了接口Output！
+17:34:41:792   硬件：下相机继承了接口iCamera！
+17:34:41:837   通讯：上位机初始化成功！
